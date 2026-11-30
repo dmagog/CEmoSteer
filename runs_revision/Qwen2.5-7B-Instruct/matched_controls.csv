@@ -1,0 +1,37 @@
+method,cohort,threshold,model_pairs,joint
+Intended subtraction,Qwen2.5-7B,0.0,42,35
+Intended subtraction,Qwen2.5-7B,0.01,42,23
+Intended subtraction,Qwen2.5-7B,0.02,42,16
+Intended subtraction,Qwen2.5-7B,0.05,42,4
+Matched random 1,Qwen2.5-7B,0.0,42,14
+Matched random 1,Qwen2.5-7B,0.01,42,11
+Matched random 1,Qwen2.5-7B,0.02,42,4
+Matched random 1,Qwen2.5-7B,0.05,42,0
+Matched random 2,Qwen2.5-7B,0.0,42,14
+Matched random 2,Qwen2.5-7B,0.01,42,6
+Matched random 2,Qwen2.5-7B,0.02,42,4
+Matched random 2,Qwen2.5-7B,0.05,42,0
+Norm-only random,Qwen2.5-7B,0.0,42,25
+Norm-only random,Qwen2.5-7B,0.01,42,10
+Norm-only random,Qwen2.5-7B,0.02,42,4
+Norm-only random,Qwen2.5-7B,0.05,42,0
+Weaker target only,Qwen2.5-7B,0.0,42,13
+Weaker target only,Qwen2.5-7B,0.01,42,7
+Weaker target only,Qwen2.5-7B,0.02,42,3
+Weaker target only,Qwen2.5-7B,0.05,42,0
+Projection removal,Qwen2.5-7B,0.0,42,37
+Projection removal,Qwen2.5-7B,0.01,42,22
+Projection removal,Qwen2.5-7B,0.02,42,13
+Projection removal,Qwen2.5-7B,0.05,42,3
+Norm-matched intended,Qwen2.5-7B,0.0,42,38
+Norm-matched intended,Qwen2.5-7B,0.01,42,22
+Norm-matched intended,Qwen2.5-7B,0.02,42,15
+Norm-matched intended,Qwen2.5-7B,0.05,42,5
+Norm-matched random,Qwen2.5-7B,0.0,42,16
+Norm-matched random,Qwen2.5-7B,0.01,42,7
+Norm-matched random,Qwen2.5-7B,0.02,42,4
+Norm-matched random,Qwen2.5-7B,0.05,42,0
+Norm-matched projection,Qwen2.5-7B,0.0,42,40
+Norm-matched projection,Qwen2.5-7B,0.01,42,24
+Norm-matched projection,Qwen2.5-7B,0.02,42,14
+Norm-matched projection,Qwen2.5-7B,0.05,42,4

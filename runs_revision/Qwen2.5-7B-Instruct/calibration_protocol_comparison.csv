@@ -1,0 +1,7 @@
+protocol,layer,coefficient,test_prompts,mean_target_effect,joint_pairs,total_pairs
+primary32,13,8.0,all56,0.13084,35,42
+primary32,13,8.0,disjoint48,0.129718,37,42
+original16,13,8.0,all56,0.13084,35,42
+original16,13,8.0,disjoint48,0.129718,37,42
+extended32,13,12.0,all56,0.207068,35,42
+extended32,13,12.0,disjoint48,0.199718,35,42

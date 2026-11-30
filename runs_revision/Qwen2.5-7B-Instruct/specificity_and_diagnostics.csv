@@ -1,0 +1,2 @@
+model,slug,raw_mean_diagonal,raw_argmax_hits,raw_strongest_offtarget,raw_specificity_gap,normalized_mean_diagonal,normalized_argmax_hits,normalized_strongest_offtarget,normalized_specificity_gap,marginal_ci_above_zero,normalized_diag_ci_low,normalized_diag_ci_high,coherence,baseline_coherence,coherence_change,degenerate
+Qwen2.5-7B,Qwen2.5-7B-Instruct,0.25056198979591837,5,0.08799642857142856,0.1625655612244898,0.13083958333333331,7,0.03753363095238095,0.09330595238095236,7/7,0.10782023490646257,0.15450894557823128,,,,0

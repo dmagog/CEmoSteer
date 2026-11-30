@@ -1,0 +1,8 @@
+experiment,condition,component,change,reference
+centered,cent_anger,anger,0.1642107142857143,baseline
+centered,cent_disgust,disgust,0.06086071428571428,baseline
+centered,cent_fear,fear,0.02042410714285714,baseline
+centered,cent_guilt,guilt,0.1256357142857143,baseline
+centered,cent_joy,joy,0.16628214285714288,baseline
+centered,cent_sadness,sadness,0.005832142857142855,baseline
+centered,cent_shame,shame,0.18363214285714283,baseline

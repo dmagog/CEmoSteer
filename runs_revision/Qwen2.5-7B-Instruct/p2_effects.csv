@@ -1,0 +1,8 @@
+experiment,condition,component,change,reference
+direct negative,neg_anger,anger,-0.02128214285714286,baseline
+direct negative,neg_disgust,disgust,-0.005273214285714286,baseline
+direct negative,neg_fear,fear,-0.07170803571428572,baseline
+direct negative,neg_guilt,guilt,-0.023364285714285716,baseline
+direct negative,neg_joy,joy,-0.06685,baseline
+direct negative,neg_sadness,sadness,-0.0634327380952381,baseline
+direct negative,neg_shame,shame,-0.06355178571428573,baseline
